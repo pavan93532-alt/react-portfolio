@@ -1,0 +1,113 @@
+/* Add these styles to your App.css file */
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4; /* Light gray background for the entire page */
+}
+
+header {
+  background-color: #2da990; /* Dark gray for header */
+  color: white;
+  padding: 1rem;
+}
+
+.hero {
+  background-color: #007bff; /* Blue for hero section */
+  color: white;
+  padding: 2rem;
+  text-align: center;
+}
+.hero-content {
+flex: 1;
+animation: slideInLeft 1s ease-out;
+}
+        
+@keyframes slideInLeft {
+  from {
+    transform: translateY(100px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+#about {
+  background-color: #fff; /* White for about section */
+  padding: 2rem;
+}
+
+#skills {
+  background-color: #f8f9fa; /* Light gray for skills */
+  padding: 2rem;
+}
+
+#education {
+  background-color: #fff; /* White for education */
+  padding: 2rem;
+   text-align: center;
+}
+
+#contact {
+  background-color: #f8f9fa; /* Light gray for contact */
+  padding: 2rem;
+}
+
+footer {
+  background-color: purple; /* Dark gray for footer */
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+
+/* Additional styles for better layout */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1rem;
+}
+
+.skill-item {
+  background-color: #e9ecef;
+  padding: 1rem;
+  text-align: center;
+  border-radius: 5px;
+}
+
+.education-container, .about-content {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.download-btn, .LinkedIn-btn {
+  display: inline-block;
+  margin: 1rem;
+  padding: 0.5rem 1rem;
+  background-color: #28a745;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.profile-image {
+  margin-top: 1rem;
+}
